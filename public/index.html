@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Aether Logic | Arc.Network</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#020202] text-white">
+    <nav class="p-10 flex justify-between items-center max-w-7xl mx-auto">
+        <h1 class="text-2xl font-black tracking-widest uppercase">Aether_Logic</h1>
+        <button id="connect-btn" class="px-8 py-3 border border-white/10 uppercase text-xs font-bold tracking-widest bg-white/5">Init_Node</button>
+    </nav>
+    <main class="max-w-7xl mx-auto px-10 py-16 grid grid-cols-1 lg:grid-cols-3 gap-12">
+        <div class="lg:col-span-2">
+            <h2 class="text-6xl font-bold mb-6 leading-tight">Orchestrate <br/>Autonomous <span class="text-indigo-500">Intelligence.</span></h2>
+            <div id="agent-grid" class="grid grid-cols-1 md:grid-cols-2 gap-6"></div>
+        </div>
+    </main>
+    <script src="https://cdn.ethers.io/lib/ethers-5.2.umd.min.js"></script>
+    <script src="../src/app.js"></script>
+</body>
+</html>
